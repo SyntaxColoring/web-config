@@ -1,0 +1,5 @@
+node_modules
+
+# package-lock.json should normally be committed,
+# but we don't run anything in this repo that would benefit from pinned dependencies.
+package-lock.json
